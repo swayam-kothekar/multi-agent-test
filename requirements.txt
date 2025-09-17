@@ -1,0 +1,8 @@
+crewai
+openai
+python-dotenv
+langchain
+langchain-community
+serpapi
+pandas
+scikit-learn
